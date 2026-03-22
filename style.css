@@ -1,0 +1,163 @@
+body {
+    background: #00000b;
+    color: grey;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 99dvh;
+    margin: 0px;
+    user-select: none;
+}
+
+#tt {
+    color: white;
+    background: #0b0022;
+    height: 80%;
+    width: 80%;
+    outline-color: #4e8676;
+    border-radius: 15px;
+    padding:15px;
+    max-width: 90%;
+    max-height:80%;
+    
+   
+}
+
+#ccug {
+    height: 10%;
+    width: 90dvw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 15px;
+    max-width: 90dvw;
+    background: linear-gradient(90deg,#005d46,#200067);
+    /*border: solid 1px #00ffc0;*/
+    
+}
+
+#cu {
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 60%;
+    text-align: left;
+    border-radius: 5px;
+    
+}
+
+#g {
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items : center;
+    text-align: center;
+    width: 30%;
+    background: #214e38;
+    border-radius: 5px;
+    border: solid 1px #d5dfff;
+    color: #d5dfff;
+    
+}
+
+#u {
+    background: #4e8676;
+    color: white;
+    outline: none;
+    height: 20px;
+    border: none;
+    border-radius:10px;
+    height: 100%;
+}
+
+#u::placeholder {
+    color: black;
+    opacity: 0.5;
+}
+
+#al {
+    position: fixed;
+    left: 0px;
+    top: 50% ;
+    height: 50px;
+    background: #4e8676;
+    margin: 0px;
+    width: 5% ;
+    color: #ffffff;
+    border-radius: 0px 5px 5px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: 2s;
+    z-index: 51;
+}
+
+#lista {
+    width: 70dvw;
+    height: 80dvh;
+    position: fixed;
+    left: -70dvw;
+    background: #2a483f;
+    transition: 2s;
+    border-radius: 15px;
+    display: block;
+    overflow: auto;
+    color: white;
+    z-index: 51;
+    
+}
+
+.nota {
+    width: 95%;
+    height: 10%;
+    background: linear-gradient(90deg,#050048,#001f17);
+    border-radius: 15px;
+    margin: 10px 0px 0px 0px;
+    display: flex;
+    flex-direction: row ;
+    justify-content: space-around ;
+    align-items: center ;
+    
+}
+
+
+.f {
+   
+  padding: 3px ;
+  color: grey;
+}
+
+@keyframes cargando {
+    
+    0% {
+        background: linear-gradient(90deg,#050048,#001f17);
+    }
+    
+    50% {
+        background: linear-gradient(90deg,#001f17,#050048);
+    }
+    
+    100% {
+        background: linear-gradient(90deg,#050048,#001f17);
+    }
+    
+        
+  
+    
+}
+
+#cortina {
+    background: rgba(50,100,120,50%);
+    width: 100dvw;
+    height: 100dvh;
+    z-index: 40;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+  
+}
+
